@@ -1,10 +1,10 @@
 # 🎮 Android Games Data Analysis & Business Insights
 
-An end-to-end Data Analytics project analyzing *6,142 Android games (2018–2025)* using Python, Excel, and Power BI. Performed data cleaning, EDA, correlation analysis, and revenue forecasting to understand gaming revenue, user engagement, retention, ratings, and marketing ROI.
+An end-to-end Data Analytics project analyzing **6,142 Android games (2018–2025)** using Python, Excel, and Power BI. Performed data cleaning, EDA, correlation analysis, and revenue forecasting to understand gaming revenue, user engagement, retention, ratings, and marketing ROI.
 
 ## 🚀 Live Application
 
-**🔗 [Click Here to Explore Live Dashboard](https://android-games-s5o9fdipwf9xn9falucgqh.streamlit.app/)**
+**🔗 [Click Here to Explore Live Dashboard](https://android-games-6cmirgrmnpf36xvojg5rxq.streamlit.app/)**
 
 Explore the interactive Streamlit dashboard with filters, KPI cards, and visualizations.
 
@@ -65,7 +65,7 @@ Explore the interactive Streamlit dashboard with filters, KPI cards, and visuali
 
 ## 📁 Repository Structure
 
-text
+```text
 Android-Games/
 │
 ├── AG_project.csv
@@ -76,21 +76,21 @@ Android-Games/
 ├── Problem_Statement.pdf
 ├── Insights.pdf
 └── README.md
-
+```
 
 ## 🚀 Run Locally
 
 Install the required libraries:
 
-bash
+```bash
 pip install -r requirements.txt
-
+```
 
 Run the Streamlit application:
 
-bash
+```bash
 streamlit run streamlit_app.py
-
+```
 
 ## ⚠️ Limitations
 
@@ -107,3 +107,5 @@ streamlit run streamlit_app.py
 - Interactive What-if Analysis
 
 ---
+
+**Developed as a Data Analytics Project | Teks Academy**
